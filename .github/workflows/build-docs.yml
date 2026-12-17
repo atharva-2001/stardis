@@ -89,8 +89,10 @@ jobs:
         if: github.event_name == 'pull_request'
         
       - name: Setup environment
-        uses: ./.github/actions/setup_env
+        uses: tardis-sn/tardis-actions/setup-env@main
         with:
+          lock-file-url-prefix: https://raw.githubusercontent.com/tardis-sn/stardis/main
+          environment-name: stardis
           os-label: linux-64
         
       - name: Install TARDIS
