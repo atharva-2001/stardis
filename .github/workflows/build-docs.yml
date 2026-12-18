@@ -89,7 +89,7 @@ jobs:
         if: github.event_name == 'pull_request'
         
       - name: Setup environment
-        uses: tardis-sn/tardis-actions/setup-env@main
+        uses: atharva-2001/github_action_setup_lfs/setup-env@tardis-actions-consolidation
         with:
           lock-file-url-prefix: https://raw.githubusercontent.com/tardis-sn/stardis/main
           environment-name: stardis
