@@ -1,0 +1,14 @@
+name: codespell
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  codespell:
+    uses: atharva-2001/github_action_setup_lfs/.github/workflows/codespell.yml@tardis-actions-consolidation
